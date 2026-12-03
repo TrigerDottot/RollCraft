@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Rollcraft</string>
+    <string name="nav_tabletop">Tabletop</string>
+    <string name="nav_workshop">Workshop</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="tabletop_ready_title">Ready on the felt</string>
+    <string name="tabletop_ready_subtitle">Tap any die below to cast immediately, or drag the dice across the tray</string>
+    <string name="tabletop_total_label">Total</string>
+    <string name="tabletop_single_label">Result</string>
+    <string name="tabletop_cooked_badge">Cooked Cast</string>
+    <string name="tabletop_cancel_label">Cancel Roll</string>
+    <string name="tabletop_drag_hint">Shake device while holding to cook the roll</string>
+    <string name="tabletop_roll_all">Roll Tray</string>
+    <string name="tabletop_clear_extra">Reset Tray</string>
+    <string name="tabletop_mode_single">Single</string>
+    <string name="tabletop_mode_stack">Stack</string>
+
+    <string name="workshop_title">Dice Workshop</string>
+    <string name="workshop_skins_heading">Dice Material Skins</string>
+    <string name="workshop_fonts_heading">Face Typography</string>
+    <string name="workshop_themes_heading">Tabletop Surface</string>
+    <string name="workshop_weights_heading">Per-Die Weight Profiles</string>
+
+    <string name="history_title">Session Ledger</string>
+    <string name="history_empty_title">No casts recorded in this session yet</string>
+    <string name="history_empty_subtitle">Cast any die on the tabletop to start tracking your session curve and deviation</string>
+    <string name="history_new_session">Start Fresh Session</string>
+
+    <string name="settings_title">Table Preferences</string>
+    <string name="settings_tactile_heading">Tactile Feedback</string>
+    <string name="settings_narrator_heading">Living Narrator</string>
+    <string name="settings_cancel_corner_heading">Cancel Corner Placement</string>
+</resources>

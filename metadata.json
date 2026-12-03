@@ -1,0 +1,6 @@
+{
+  "name": "Rollcraft",
+  "description": "Tactile tabletop dice roller with physics gestures, customizable skins, face fonts, weight profiles, and session luck narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
